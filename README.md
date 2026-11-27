@@ -206,8 +206,6 @@ Climate_Geospatial_ML/
 │   ├── feature_engineering.py
 │   ├── preprocessing.py
 │   ├── prediction.py
-│   ├── train.py
-│   ├── evaluation.py
 │   └── visualization.py
 │
 ├── models/
